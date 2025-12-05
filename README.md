@@ -12,7 +12,7 @@ SSRF Payload Generator
 options:
   -h, --help            show this help message and exit
   --domain DOMAIN [DOMAIN ...], -d DOMAIN [DOMAIN ...]
-                        One or more domains or absolute URLs for remote payloads (e.g. evil.com example.com /favicon.ico)
+                        One or more domains or absolute URLs for remote payloads (e.g. <collab>.oastify.com example.com /favicon.ico)
   --os {win,linux} [{win,linux} ...], -s {win,linux} [{win,linux} ...]
                         Which OS local-file probes to include (default: both)
   --escape-quotes, -e   Escape all double quotes in the output (" → \" )

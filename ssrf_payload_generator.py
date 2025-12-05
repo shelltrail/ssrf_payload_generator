@@ -185,7 +185,7 @@ def parse_args():
         "--domain", "-d",
         nargs="+",
         default=["127.0.0.1"],
-        help="One or more domains or absolute URLs for remote payloads (e.g. evil.com example.com /favicon.ico)"
+        help="One or more domains or absolute URLs for remote payloads (e.g. <collab>.oastify.com example.com /favicon.ico)"
     )
     parser.add_argument(
         "--os", "-s",
